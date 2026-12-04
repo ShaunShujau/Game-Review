@@ -1,61 +1,188 @@
 *{
-     box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background-color: rgb(70, 65, 65);
-    color: white;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+body{
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(70, 65, 65);
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-header {
-    background-color: rgb(50, 50, 50);
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;   /* stays at the top but keeps its space in the layout */
-    top: 0;
+header{
+  background-color: rgb(50, 50, 50);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
 }
 
-.logo {
-    font-size: 1.8rem;
+.logo{
+  font-size: 1.8rem;
 }
 
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 2rem;
-    margin: 0;
-    padding: 0;
+nav ul{
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
 }
 
 a{
-    color: white;
-    text-decoration: none;
+  color: white;
+  text-decoration: none;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 10px;
+nav a{
+  color: white;
+  text-decoration: none;
+  padding: 10px;
 }
 
-nav a:hover {
-    text-decoration: underline;
+nav a:hover{
+  text-decoration: underline;
 }
 
-main {
-    flex: 1;            /* takes the leftover space, pushing the footer down */
-    padding: 2rem;
+main{
+  flex: 1;
+  padding: 2rem;
 }
 
-footer {
-    background-color: rgb(50, 50, 50);
-    text-align: center;
-    padding: 1rem;
+footer{
+  background-color: rgb(50, 50, 50);
+  text-align: center;
+  padding: 1rem;
+}
+
+.signup-btn {
+  background: rgb(50, 50, 50);
+  color: white;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.signup-btn:hover{
+  text-decoration: underline;
+}
+
+.signup-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.signup-overlay[hidden]{ display: none;
+}
+
+.signup-modal{
+  position: relative;
+  background: rgb(50, 50, 50);
+  color: white;
+  width: 100%;
+  max-width: 380px;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.signup-modal h2{
+  margin: 0 0 1rem;
+}
+
+.signup-modal label{
+  display: block; margin: 1rem 0 0.3rem;
+}
+
+.signup-modal input{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: rgb(70, 65, 65);
+  color: white;
+  font: inherit;
+}
+
+.signup-submit{
+  width: 100%;
+  margin-top: 1.5rem;
+  background: #282727;
+  color: white;
+  border: 0;
+  padding: 12px;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.signup-submit:disabled{
+ opacity: 0.6; cursor: wait;
+}
+
+.signup-close{
+  position: absolute;
+  top: 0.4rem;
+  right: 0.8rem;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.signup-error{
+  color: #ff8b8b;
+}
+
+.signup-ok{
+  color: #8be0a8;
+}
+
+.auth-slot{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.auth-greeting{
+   white-space: nowrap;
+}
+
+.signup-btn-ghost{
+  background: transparent;
+  border: 1px solid #888;
+}
+
+.signup-btn-ghost:hover{
+   background: rgba(255, 255, 255, 0.1)
+}
+
+.auth-switch{
+  margin: 1.2rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.link-btn{
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #f4ebef;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-btn:hover{
+   color: white;
 }
