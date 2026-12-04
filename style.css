@@ -186,3 +186,46 @@ footer{
 .link-btn:hover{
    color: white;
 }
+
+.auth-divider{
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+  color: #aaa;
+  font-size: 0.85rem;
+}
+.auth-divider::before, .auth-divider::after{
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #666;
+}
+
+.google-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  background: rgb(255, 240, 240);
+  color: #1f1f1f;
+  border: 0;
+  padding: 11px;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.google-btn:hover{
+  background: #c2c0c0;
+}
+
+.google-btn:disabled{
+  opacity: 0.6; 
+  cursor: wait;}
+
+  .google-btn svg{
+  flex: none;
+}
