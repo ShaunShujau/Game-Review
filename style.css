@@ -125,6 +125,10 @@ footer{
   cursor: pointer;
 }
 
+.signup-submit:hover{
+  background: #868484;
+}
+
 .signup-submit:disabled{
  opacity: 0.6; cursor: wait;
 }
@@ -195,6 +199,7 @@ footer{
   color: #aaa;
   font-size: 0.85rem;
 }
+
 .auth-divider::before, .auth-divider::after{
   content: "";
   flex: 1;
@@ -208,8 +213,8 @@ footer{
   align-items: center;
   justify-content: center;
   gap: 0.7rem;
-  background: rgb(255, 240, 240);
-  color: #1f1f1f;
+  background: #282727;
+  color: #fff4f4;
   border: 0;
   padding: 11px;
   border-radius: 6px;
@@ -219,13 +224,13 @@ footer{
 }
 
 .google-btn:hover{
-  background: #c2c0c0;
+  background: #868484;
 }
 
 .google-btn:disabled{
   opacity: 0.6; 
   cursor: wait;}
 
-  .google-btn svg{
+.google-btn svg{
   flex: none;
 }
