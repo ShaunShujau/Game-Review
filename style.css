@@ -55,20 +55,20 @@ main{
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-  .card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.5rem;
-    padding: 2rem;
-  }
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
 
-  .card2-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.5rem;
-    padding: 2rem;
-    margin-top: 10px;
-  }
+.card2-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  margin-top: 10px;
+}
   
 .card {
   background-color: rgb(55, 53, 53);
@@ -93,19 +93,16 @@ main{
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   margin-top: 10px;
   color: white;
-  background-color: rgb(65, 55, 55);
+  background-color: rgb(37, 33, 33);
   padding: 5px;
 }
 
-.card img{
+.card img, .card2 img{
   width: 26vw;
+  height: 30vh;
   border-radius: 10px;
 }
 
-.card2 img{
-  width: 27vw;
-  border-radius: 10px;
-}
 
 footer{
   background-color: rgb(50, 50, 50);
