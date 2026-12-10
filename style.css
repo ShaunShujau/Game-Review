@@ -61,14 +61,6 @@ main{
   gap: 1.5rem;
   padding: 2rem;
 }
-
-.card2-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.5rem;
-  padding: 2rem;
-  margin-top: 10px;
-}
   
 .card {
   background-color: rgb(55, 53, 53);
